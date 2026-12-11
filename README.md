@@ -1,12 +1,12 @@
 # Tahseen Zaman — Business Intelligence Analyst Portfolio
 
-**Aspiring Business Intelligence Analyst | Data Analyst | M.S. in Data Science Student**
+**Aspiring Business Intelligence Analyst | Data Analyst | **
 
 Focused on transforming complex data into clear insights, reliable reporting, and actionable business decisions.
 
 ## About Me
 
-I am an early-career data professional pursuing a Master of Science in Data Science at Boston University. I am also enrolled in the AI Native Business Intelligence program at Per Scholas, where I am developing practical skills in business reporting, data visualization, and AI-assisted analytics.
+I am an early-career data professional pursuing a Master of Science in Data Science. I am also enrolled in the AI Native Business Intelligence program at Per Scholas, where I am developing practical skills in business reporting, data visualization, and AI-assisted analytics.
 
 My goal is to combine business intelligence, statistical analysis, and data science to help organizations understand performance and make informed decisions.
 

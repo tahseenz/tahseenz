@@ -1,6 +1,6 @@
 # Tahseen Zaman — Business Intelligence Analyst Portfolio
 
-**Aspiring Business Intelligence Analyst | Data Analyst 
+Aspiring Business Intelligence Analyst | Data Analyst 
 
 Focused on transforming complex data into clear insights, reliable reporting, and actionable business decisions.
 
